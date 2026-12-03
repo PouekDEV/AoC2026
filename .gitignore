@@ -1,2 +1,4 @@
 main
 *.txt
+test.c
+.vscode/
